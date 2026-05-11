@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My First Internship</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#0f172a,#1e293b,#334155);
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow:hidden;
+      color:white;
+    }
+
+    .container{
+      width:90%;
+      max-width:900px;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+      border-radius:25px;
+      padding:40px;
+      text-align:center;
+      box-shadow:0 0 30px rgba(0,0,0,0.4);
+      animation: fadeIn 1.5s ease;
+      position:relative;
+    }
+
+    .badge{
+      background:#22c55e;
+      color:white;
+      padding:10px 25px;
+      border-radius:50px;
+      display:inline-block;
+      font-size:18px;
+      margin-bottom:20px;
+      font-weight:bold;
+      animation:bounce 2s infinite;
+    }
+
+    h1{
+      font-size:50px;
+      margin-bottom:15px;
+      color:#facc15;
+    }
+
+    h2{
+      font-size:30px;
+      margin-bottom:20px;
+      color:#38bdf8;
+    }
+
+    p{
+      font-size:20px;
+      line-height:1.8;
+      margin-bottom:25px;
+      color:#e2e8f0;
+    }
+
+    .highlight{
+      color:#22c55e;
+      font-weight:bold;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 30px;
+      background:#f97316;
+      color:white;
+      text-decoration:none;
+      border-radius:12px;
+      font-size:18px;
+      transition:0.4s;
+    }
+
+    .btn:hover{
+      background:#ea580c;
+      transform:scale(1.08);
+    }
+
+    .circle{
+      position:absolute;
+      border-radius:50%;
+      opacity:0.2;
+      animation: float 6s infinite ease-in-out;
+    }
+
+    .c1{
+      width:150px;
+      height:150px;
+      background:#38bdf8;
+      top:-50px;
+      left:-50px;
+    }
+
+    .c2{
+      width:200px;
+      height:200px;
+      background:#22c55e;
+      bottom:-70px;
+      right:-70px;
+    }
+
+    @keyframes fadeIn{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    @keyframes bounce{
+      0%,100%{
+        transform:translateY(0);
+      }
+      50%{
+        transform:translateY(-8px);
+      }
+    }
+
+    @keyframes float{
+      0%,100%{
+        transform:translateY(0px);
+      }
+      50%{
+        transform:translateY(20px);
+      }
+    }
+
+    footer{
+      margin-top:30px;
+      font-size:15px;
+      color:#cbd5e1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="circle c1"></div>
+    <div class="circle c2"></div>
+
+    <div class="badge">
+      🎉 Achievement Unlocked
+    </div>
+
+    <h1>My First Internship</h1>
+
+    <h2>at Xevyte Company 🚀</h2>
+
+    <p>
+      I’m excited to share that I have officially started my
+      <span class="highlight">first internship journey</span>
+      at <span class="highlight">Xevyte</span>.
+    </p>
+
+    <p>
+      This is the beginning of a new chapter where I will learn,
+      grow, build projects, and improve my technical skills.
+    </p>
+
+    <p>
+      Thank you to everyone who supported me on this journey 💙
+    </p>
+
+    <a href="#" class="btn">Welcome To My Journey</a>
+
+    <footer>
+      Designed with ❤️ by Hema
+    </footer>
+
+  </div>
+
+</body>
+</html>
